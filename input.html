@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>Login</title>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+  }
+            /* Bordered form */
+form {
+  border: 3px solid #f1f1f1;
+  
+}
+
+/* Full-width inputs */
+input[type=text], input[type=password], 
+ input[type=email] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid white;
+  box-sizing: border-box;
+}
+body {
+    background: linear-gradient(to bottom, #042c01 23%, #14a078 95%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #092e00;
+    padding: 20px;
+    max-width: 40%;
+    margin-left: auto;
+     margin-right: auto;}
+
+/* Set a style for all buttons */
+button {
+  background-color:  rgb(24, 114, 8);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Add a hover effect for buttons */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Center the avatar image inside this container */
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}
+
+/* Avatar image */
+img.avatar {
+  width: 50%;
+  
+}
+
+/* Add padding to containers */
+.container {
+  padding: 16px;
+  color: whitesmoke;
+
+}
+.container2 {
+  padding: 16px;
+  color: whitesmoke;
+
+}
+
+
+
+        </style>
+    </head>
+    <body >
+        <form action="input.php" method="post">
+            <div class="imgcontainer">
+              <img src="cricket2.png" alt="Avatar" class="avatar">
+            </div>
+          
+            <div class="container">
+               <label for="name">Name</label>
+              <input type="text" placeholder="Enter Your Name" name="name" required> 
+              <label for="email">Email</label>
+              <input type="text" placeholder="Enter Email" name="email" required>
+              <label for="uname">Username</label>
+              <input type="text" placeholder="Enter Username" name="uname" required>
+          
+              <label for="psw">Password</label>
+              <input type="password" placeholder="Enter Password" name="psw" required>
+          
+            <button type="submit" name="sub" >Create Account</button>
+              
+            </div>
+          
+                </form>
+                <div class="container2">
+                    <button type="submit" name="sub" onclick="document.location='login.html'" >Go Back</button>
+                </div>
+                                </body>
+                </html>

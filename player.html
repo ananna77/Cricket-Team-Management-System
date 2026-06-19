@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Player Information Form</title>
+    <link rel="stylesheet" type="text/css" href="player.css">
+    <style>
+      /* Importing Google font - Open Sans */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+  }
+      .topnav {
+    background-color: linear-gradient(to bottom, #042c01 23%, #14a078 95%);
+    overflow: hidden;
+  }
+  
+  /* Style the links inside the navigation bar */
+  .topnav a {
+    float: right;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 20px 15px;
+    text-decoration: none;
+    font-size: 17px;
+  }
+  
+  /* Change the color of links on hover */
+  .topnav a:hover {
+    background-color: #ddd;
+    color: black;
+  }
+  
+  /* Add a color to the active/current link */
+  .topnav a.active {
+    background-color: rgb(5, 114, 3);
+    color: white;
+  }
+  .header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, #042c01 23%, #14a078 95%);
+    color: white;
+    font-size: 20px;
+    max-width: 650px;
+    margin: auto;
+      }
+      body {
+    background: linear-gradient(to bottom, #042c01 23%, #14a078 95%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #092e00;
+    padding: 20px;
+    max-width: 100%;
+}
+form {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    max-width: 650px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 10px 0px 5px;
+}
+
+        .button1 {
+          
+          display: inline-block;
+          padding:10px 20px;
+          font-size: 15px;
+          cursor: pointer;
+          text-align: center;
+          text-decoration: none;
+          outline: none;
+          color: #ffffff;
+          background-color: rgb(24, 114, 8);
+          border: none;
+          
+          }
+        
+        .button1:hover {background-color: #3e8e41}
+        
+        .button1:active {
+          background-color: #3e8e41;
+          box-shadow: 0 5px #d8d8d8;
+          transform: translateY(4px);
+        }
+        
+        input[type="text" ],
+input[type="number"],
+input[type="tel"],
+input[type="email"] , 
+select, textarea
+{
+    width: 97%;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+
+
+p {
+    text-align: center;
+    color: #f7f2f2;
+    
+}
+
+        
+
+        </style>
+</head>
+<body>
+  <div class="topnav">
+  
+  
+
+  
+  <a href="scorers.php">Scores</a>
+  <a href="contract.php">Contracts</a>
+  <a href="Teams.php">Teams</a>
+  <a href="awards.php">Awards</a>
+  <a href="match.php">Match Schedule</a>
+  <a class="active" href="homepage.html">Home</a>
+</div>
+
+    <div class="header">
+        <h2 >Registration Form</h2>
+              </div>
+
+<form action="database.php", method="post">
+    <label for="id"><b>Player Id</b></label><br>
+    <input type="number" id="id" name="id" placeholder="Enter Player Id" required><br>
+    <label for="fname"><b>Full Name</b></label><br>
+    <input type="text" id="fname" name="fname" placeholder="Enter your name" required><br>
+    <label for="ag"><b>Age</b></label><br>
+    <input type="number" id="ag" name="ag" placeholder="Enter your age" required><br>
+    <label for="nation"><b>Nationality</b></label><br>
+      <select id="nation" name="nation">
+      <option value="option" >select Country</option>
+      <option value="Australia">Australia</option>
+      <option value="West Indies">West Indies</option>
+      <option value="England">England</option>
+      <option value="Pakistan">Pakistan</option>
+      <option value="Bangladesh">Bangladesh</option>
+      <option value="India">India</option>
+      <option value="South Africa">South Africa</option>
+    </select>
+    <label for="degree"><b>Degree</b></label><br>
+    <select id="degree" name="degree">
+      <option value="option" >select degree</option>
+      <option value="M.A./M.S.C">M.A./M.S.C</option>
+      <option value="B.A./B.S.C">B.A./B.S.C</option>
+      <option value="Higher Secondary">Higher Secondary</option>
+      <option value="Secondary School">Secondary School</option>
+      <option value="Below Secondary">Below Secondary</option>
+          </select>
+    <label for="inst"><b>Institute</b></label><br>
+    <input type="text" id="inst" name="inst" placeholder="Enter your institute"><br><br>
+    <label for="pass"><b>Passing Year</b></label><br>
+    <select id="pass" name="pass">
+      <option value="option" >Select Year</option>
+      <option value="2000">2000</option>
+      <option value="2001">2001</option>
+      <option value="2002">2002</option>
+      <option value="2003">2003</option>
+      <option value="2004">2004</option>
+      <option value="2005">2005</option>
+      <option value="2006">2006</option>
+      <option value="2007">2007</option>
+      <option value="2008">2008</option>
+      <option value="2009">2009</option>
+      <option value="2010">2010</option>
+      <option value="2011">2011</option>
+      <option value="2012">2012</option>
+      <option value="2013">2013</option>
+      <option value="2014">2014</option>
+      <option value="2015">2015</option>
+      <option value="2016">2016</option>
+      <option value="2017">2017</option>
+      <option value="2018">2018</option>
+      <option value="2019">2019</option>
+      <option value="2020">2020</option>
+      <option value="2021">2021</option>
+      <option value="2023">2023</option>
+      <option value="2024">2024</option>
+     </select>
+    <label for="AD"><b>Address</b></label><br>
+    <input type="text" id="add" name="add" placeholder="Enter your address" required><br><br>
+    <label for="em"><b>Email</b></label><br>
+    <input type="email" id="em" name="em" placeholder="ex-abc@gmail.com"required><br><br>
+    <label for="ph"><b>Phone</b></label><br>
+    <input type="tel" id="ph" name="ph" placeholder="Enter your phone no" required><br><br>
+    <label for="suc"><b>Success</b></label><br>
+    <input type="text" id="suc" name="suc" placeholder="Enter your Success"><br><br>
+    <button type="submit" name="sub" class="button1"></h2>Register</h2></button> 
+   </form>
+
+</body>
+</html>
